@@ -7,7 +7,7 @@ Soy Desarrollador
 Me encanta la tecnología y la informática, mi formación siempre ha estado relacionada con este mundo, desde la electrónica hasta la programación, llevo 5 años incorporando habilidades y experiencia en tecnologías de desarrollo web. Enfocado en el Frontend, buenas prácticas y en la medida de lo posible estar al día de las nuevas tecnologías. Me gusta el trabajo en equipo, poder aprender de mis compañero y al mismo tiempo ofrecer mis conocimientos.
 
 * 🌍  Vivo en Málaga, España
-* 🖥️  Mira mi portafolio [ir](http://davidmg23.github.io/davidmoralesgarcia/)
+<!-- * 🖥️  Mira mi portafolio [ir](http://davidmg23.github.io/davidmoralesgarcia/) -->
 * ✉️  Puedes enviarme un correo a [aquí](mailto:davidmg2330@protonmail.com)
 * 🧠  Actualmente estoy aprendiendo Python
 
