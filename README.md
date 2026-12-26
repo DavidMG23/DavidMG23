@@ -7,8 +7,8 @@ Soy Desarrollador
 Me encanta la tecnología y la informática, mi formación siempre ha estado relacionada con este mundo, desde la electrónica hasta la programación, llevo 5 años incorporando habilidades y experiencia en tecnologías de desarrollo web. Enfocado en el Frontend, buenas prácticas y en la medida de lo posible estar al día de las nuevas tecnologías. Me gusta el trabajo en equipo, poder aprender de mis compañero y al mismo tiempo ofrecer mis conocimientos.
 
 * 🌍  Vivo en Málaga, España
-* 🖥️  Mira mi portafolio aquí [link](http://davidmg23.github.io/davidmoralesgarcia/)
-* ✉️  Puedes enviarme un correo a [davidmorales.gs@gmail.com](mailto:davidmorales.gs@gmail.com)
+* 🖥️  Mira mi portafolio [ir](http://davidmg23.github.io/davidmoralesgarcia/)
+* ✉️  Puedes enviarme un correo a [aquí](mailto:davidmg2330@protonmail.com)
 * 🧠  Actualmente estoy aprendiendo Python
 
 ### Habilidades
@@ -21,5 +21,5 @@ Me encanta la tecnología y la informática, mi formación siempre ha estado rel
 
 <p align="left"> <a href="https://www.github.com/DavidMG23" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/davidmoralesgarcia" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
 
-![GitHub Snake dark](https://raw.githubusercontent.com/DavidMG23/snk/output/github-snake-dark.svg)
+<!-- ![GitHub Snake dark](https://raw.githubusercontent.com/DavidMG23/snk/output/github-snake-dark.svg) -->
 
