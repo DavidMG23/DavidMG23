@@ -1,25 +1,108 @@
-Hola ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) Soy David Morales García
-============================================================================================================================================
+# 👋 ¡Hola! Soy David
 
-Soy Desarrollador
--------------
+### 💻 Tecnología · Linux · Python · Aprendizaje continuo
 
-Me encanta la tecnología y la informática, mi formación siempre ha estado relacionada con este mundo, desde la electrónica hasta la programación, llevo 5 años incorporando habilidades y experiencia en tecnologías de desarrollo web. Enfocado en el Frontend, buenas prácticas y en la medida de lo posible estar al día de las nuevas tecnologías. Me gusta el trabajo en equipo, poder aprender de mis compañero y al mismo tiempo ofrecer mis conocimientos.
+Me interesa la tecnología, la informática y la personalización de sistemas.
 
-* 🌍  Vivo en Málaga, España
-<!-- * 🖥️  Mira mi portafolio [ir](http://davidmg23.github.io/davidmoralesgarcia/) -->
-* ✉️  Puedes enviarme un correo a [aquí](mailto:davidmg2330@protonmail.com)
-* 🧠  Actualmente estoy aprendiendo Python
+Disfruto explorando herramientas, probando distribuciones Linux y aprendiendo programación.
 
-### Habilidades
+Mi objetivo es aprender, experimentar y mejorar mis conocimientos tecnológicos.
 
-<p align="left">
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/gnubash.svg" width="36" height="36" alt="GNU Bash" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" height="36" alt="VS Code" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a><a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" height="36" alt="Sass" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a>
-</p>
+---
 
-### Redes
+## 🛠️ Tecnologías e intereses
 
-<p align="left"> <a href="https://www.github.com/DavidMG23" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/davidmoralesgarcia" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
+### Sistemas operativos
+
+![Windows 11](https://img.shields.io/badge/Windows_11-1E2030?style=for-the-badge&logo=windows11&logoColor=8AADF4)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-1E2030?style=for-the-badge&logo=ubuntu&logoColor=F5A97F)
+![Zorin OS](https://img.shields.io/badge/Zorin_OS-1E2030?style=for-the-badge&logo=zorin&logoColor=8AADF4)
+![Linux](https://img.shields.io/badge/Linux-1E2030?style=for-the-badge&logo=linux&logoColor=C6A0F6)
+
+### Programación
+
+![Python](https://img.shields.io/badge/Python-1E2030?style=for-the-badge&logo=python&logoColor=EED49F)
+
+### Herramientas y entornos
+
+![Git](https://img.shields.io/badge/Git-1E2030?style=for-the-badge&logo=git&logoColor=F5A97F)
+![GitHub](https://img.shields.io/badge/GitHub-1E2030?style=for-the-badge&logo=github&logoColor=C6A0F6)
+![GNOME](https://img.shields.io/badge/GNOME-1E2030?style=for-the-badge&logo=gnome&logoColor=8AADF4)
+
+---
+
+## 🐧 Mi entorno Linux
+
+Actualmente utilizo diferentes sistemas operativos:
+
+- **Windows 11:** sistema para gaming y otras tareas.
+- **Ubuntu:** entorno adicional de experimentación.
+- **Zorin OS:** mi sistema Linux principal.
+
+Mis áreas de interés:
+
+- Personalización del escritorio Linux.
+- Administración y configuración del sistema.
+- Arranque UEFI y personalización de GRUB.
+- Compatibilidad de hardware y controladores.
+- Seguridad y estabilidad del sistema.
+
+## 🐍 Aprendiendo Python
+
+Estoy aprendiendo **Python** y desarrollando mis conocimientos de programación.
+
+Me interesa comprender los fundamentos del lenguaje y aplicarlos mediante ejercicios prácticos.
+
+**Nivel actual:** 🌱 Principiante · Aprendizaje en curso.
+
+Áreas de aprendizaje:
+
+- Sintaxis y fundamentos de Python.
+- Variables y tipos de datos.
+- Estructuras de control.
+- Funciones y módulos.
+- Manejo de archivos.
+- Automatización de tareas.
+- Desarrollo de pequeños proyectos.
+
+Mi objetivo es convertir los conocimientos teóricos en proyectos funcionales.
+
+---
+
+## 🚀 Mis proyectos
+
+Este espacio recogerá mis proyectos y experimentos personales.
+
+Quiero documentar mi evolución y compartir mis avances.
+
+**Próximamente:**
+- 🐍 Ejercicios y proyectos de Python.
+- 🐧 Configuraciones y personalizaciones Linux.
+- ⚙️ Scripts y automatizaciones.
+- 🧪 Experimentos tecnológicos.
+
+---
+
+## 📚 Actualmente aprendiendo
+
+- 🐍 Python y fundamentos de programación.
+- 🐧 GNU/Linux y administración de sistemas.
+- ⚙️ Automatización y herramientas informáticas.
+- 🤖 Inteligencia artificial y nuevas tecnologías.
+- 💻 Hardware y arquitectura de PC.
+
+---
+
+## 🎯 Mi filosofía
+
+> Experimentar, aprender y mejorar.
+>
+> La tecnología se disfruta más cuando entiendes cómo funciona.
+
+---
+
+### 👋 ¡Gracias por visitar mi perfil!
+
+*Siempre aprendiendo. Siempre experimentando.*
 
 <!-- ![GitHub Snake dark](https://raw.githubusercontent.com/DavidMG23/snk/output/github-snake-dark.svg) -->
-
